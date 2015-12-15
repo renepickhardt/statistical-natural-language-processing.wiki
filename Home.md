@@ -23,6 +23,7 @@ statistics can and shoul be applied to a word level, sentence level, part of spe
 * word cluster / document cluster?
 * statistical measures like: modal, mean, median (if applicable at all...) percentile, histogram,
 * is it possible to detect semantics with statistical measures only?
+* [Semantic compression](https://en.wikipedia.org/wiki/Semantic_compression)
 
 ### similarity measures
 * euclidean distance
